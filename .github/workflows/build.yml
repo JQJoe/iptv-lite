@@ -36,6 +36,6 @@ jobs:
           context: upstream
           platforms: linux/arm64
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/iptv-lite:latest
+          tags: ghcr.io/jqjoe/iptv-lite:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
