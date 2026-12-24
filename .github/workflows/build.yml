@@ -18,6 +18,8 @@ jobs:
       - name: Fetch upstream akiralereal/iptv
         run: |
           git clone --depth=1 https://github.com/akiralereal/iptv.git upstream
+          node strip-modules.mjs upstream
+          node --check upstream/extractors/registry.js
           cp Dockerfile upstream/Dockerfile
 
       - name: Log in to GitHub Container Registry
